@@ -38,6 +38,7 @@ running-analytics-strava/
 │       ├── kpi_mensal.csv
 │       └── kpi_semanal.csv
 ├── notebooks/Strava_Analysis.ipynb
+├── powerbi/Dashboard Strava.pbix
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
