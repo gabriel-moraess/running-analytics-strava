@@ -2,7 +2,7 @@
 
 Projeto de análise de dados de corrida a partir de atividades exportadas do Strava. O objetivo é transformar registros esportivos em indicadores para acompanhar evolução, desempenho e consistência dos treinos.
 
-> **Status:** notebook Python e bases CSV publicados. O relatório Power BI será adicionado na pasta `powerbi/` quando o envio do arquivo PBIX estiver disponível.
+> **Status:** notebook Python, bases CSV e relatório Power BI publicados.
 
 ## Visão geral
 
@@ -14,7 +14,7 @@ O projeto explora o histórico de corridas para responder perguntas como:
 
 ## Dashboard Power BI
 
-O relatório foi desenvolvido com três páginas:
+O relatório foi desenvolvido com três páginas. O arquivo PBIX está disponível em [`powerbi/Dashboard Strava.pbix`](powerbi/Dashboard%20Strava.pbix).
 - **Evolução:** visão geral do volume de corrida e da evolução dos treinos.
 - **Performance:** indicadores de pace, frequência cardíaca, cadência e ganho de elevação, conforme a disponibilidade dos dados.
 - **Consistência:** frequência por dia da semana e mês, semanas com atividade e intervalo médio entre corridas.
