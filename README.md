@@ -1,13 +1,12 @@
 # Running Analytics — Strava
 
-Projeto de análise de dados de corrida a partir de atividades exportadas do Strava. O objetivo é transformar registros esportivos em indicadores que ajudem a acompanhar a evolução, o desempenho e a consistência dos treinos.
+Projeto de análise de dados de corrida a partir de atividades exportadas do Strava. O objetivo é transformar registros esportivos em indicadores para acompanhar evolução, desempenho e consistência dos treinos.
 
-> **Status:** Dashboard Power BI desenvolvido. O repositório está em sua etapa inicial de documentação; os arquivos de código, dados anonimizados e o relatório serão adicionados após revisão.
+> **Status:** notebook Python e bases CSV publicados. O relatório Power BI será adicionado na pasta `powerbi/` quando o envio do arquivo PBIX estiver disponível.
 
 ## Visão geral
 
 O projeto explora o histórico de corridas para responder perguntas como:
-
 - Como evoluíram a distância e o volume de treinos ao longo do tempo?
 - Como se comportam os indicadores de performance?
 - Em quais dias da semana e meses há maior frequência de corridas?
@@ -15,23 +14,47 @@ O projeto explora o histórico de corridas para responder perguntas como:
 
 ## Dashboard Power BI
 
-O relatório está organizado em três páginas:
+O relatório foi desenvolvido com três páginas:
+- **Evolução:** visão geral do volume de corrida e da evolução dos treinos.
+- **Performance:** indicadores de pace, frequência cardíaca, cadência e ganho de elevação, conforme a disponibilidade dos dados.
+- **Consistência:** frequência por dia da semana e mês, semanas com atividade e intervalo médio entre corridas.
 
-### 1. Evolução
+## Tecnologias
 
-Visão geral do volume de corrida e da evolução dos treinos ao longo do tempo.
+- Python e Pandas — preparação e manipulação dos dados.
+- NumPy — operações numéricas.
+- Matplotlib — visualizações exploratórias.
+- Power BI e DAX — modelagem, indicadores e visualização.
 
-### 2. Performance
+## Estrutura atual
 
-Indicadores relacionados ao desempenho, incluindo pace, frequência cardíaca, cadência e ganho de elevação, conforme a disponibilidade dos dados.
+```text
+running-analytics-strava/
+├── data/
+│   ├── raw/activities.csv
+│   └── processed/
+│       ├── fato_corridas.csv
+│       ├── kpi_geral.csv
+│       ├── kpi_mensal.csv
+│       └── kpi_semanal.csv
+├── notebooks/Strava_Analysis.ipynb
+├── requirements.txt
+├── .gitignore
+├── LICENSE
+└── README.md
+```
 
-### 3. Consistência
+## Como executar
 
-Análise da frequência de treinos por dia da semana e por mês, semanas com atividade e intervalo médio entre corridas.
+1. Clone o repositório.
+2. Instale as dependências com `pip install -r requirements.txt`.
+3. Abra `notebooks/Strava_Analysis.ipynb` no Jupyter.
+4. Execute as células em ordem. O notebook lê `data/raw/activities.csv` e grava os CSVs tratados em `data/processed/`.
 
-## Tecnologias utilizadas
+## Autor
 
-- **Python** — preparação e análise dos dados.
-- **Pandas** — manipulação de dados.
-- **Power BI** — modelagem, medidas e visualização.
-- **DAX** — construção de indicadores e métricas.
+**Gabriel Moraes Silva**  
+Pós-graduação em Data Analytics | Administração
+
+- [GitHub](https://github.com/gabriel-moraess)
+- [LinkedIn](https://www.linkedin.com/in/gabriel-moraes-%E2%88%B4-470703128/)
