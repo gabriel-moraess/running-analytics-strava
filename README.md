@@ -19,6 +19,20 @@ O relatório foi desenvolvido com três páginas. O arquivo PBIX está disponív
 - **Performance:** indicadores de pace, frequência cardíaca, cadência e ganho de elevação, conforme a disponibilidade dos dados.
 - **Consistência:** frequência por dia da semana e mês, semanas com atividade e intervalo médio entre corridas.
 
+## Prévia do dashboard
+
+### Evolução
+
+![Página Evolução](images/dashboard-evolucao.webp)
+
+### Performance
+
+![Página Performance](images/dashboard-performance.webp)
+
+### Consistência
+
+![Página Consistência](images/dashboard-consistencia.webp)
+
 ## Tecnologias
 
 - Python e Pandas — preparação e manipulação dos dados.
